@@ -11,3 +11,10 @@ Become a skilled AI/ML Engineer.
 
 ## Projects
 My machine learning projects will be added here.
+## Technical Skills
+
+- Python
+- Machine Learning
+- Computer Vision
+- Deep Learning
+- Git and GitHub
